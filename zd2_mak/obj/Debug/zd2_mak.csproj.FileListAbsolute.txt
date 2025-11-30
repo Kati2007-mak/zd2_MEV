@@ -1,0 +1,10 @@
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\bin\Debug\zd2_NNA.exe.config
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\bin\Debug\zd2_NNA.exe
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\bin\Debug\zd2_NNA.pdb
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_mak.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_NNA.Form1.resources
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_NNA.Properties.Resources.resources
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_mak.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_mak.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_NNA.exe
+C:\Users\DELL\Desktop\ТУТ ВСЕ ЗАДАНИЯ\mak2\zd2_NNA\obj\Debug\zd2_NNA.pdb
